@@ -21,8 +21,8 @@ A list of tags that can bypass claims for mods can be found below.
 | bypass/farmland_trampled | Yes | Yes | Yes | Yes |
 | bypass/block_placed | Yes | Yes | Yes | Yes |
 | bypass/bucket_filled | Yes | No | Yes | Yes |
-| bypass/pick_up_xp | | | | |
-| bypass/pick_up_item | | | | |
+| bypass/pick_up_xp | Yes | No | Yes | Yes |
+| bypass/pick_up_item | Yes | No | Yes | Yes |
 | bypass/entity_griefing | | | | |
 | bypass/bonemeal_used | | | | |
 | bypass/struck_by_lightning | | | | |

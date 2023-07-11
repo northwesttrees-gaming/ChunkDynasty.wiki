@@ -19,8 +19,8 @@ A list of tags that can bypass claims for mods can be found below.
 | bypass/before_entity_hurt | Yes | No | Yes | Yes |
 | bypass/before_entity_hurt_event | ^ | ^ | ^ | ^ |
 | bypass/farmland_trampled | Yes | Yes | Yes | Yes |
-| bypass/block_placed | | | | |
-| bypass/bucket_filled | | | | |
+| bypass/block_placed | Yes | Yes | Yes | Yes |
+| bypass/bucket_filled | Yes | No | Yes | Yes |
 | bypass/pick_up_xp | | | | |
 | bypass/pick_up_item | | | | |
 | bypass/entity_griefing | | | | |

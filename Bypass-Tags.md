@@ -1,0 +1,25 @@
+# Overview
+A list of tags that can bypass claims for mods can be found below.
+
+## Notes
+- All tags are under the ``northguard`` namespace.
+- Items for players are for the main-hand item.
+- Items for entities are for slot 0 in their inventory.
+- Biomes can disable NorthGuard in specific biomes.
+- Entities don't support players but do support most entities.
+- Blocks can allow functions such as right-click events through NorthGaurd.
+
+| Tag | Biome | Block | Entity | Item |
+| --- | --- | --- | --- | --- |
+| bypass/right_click_block | Yes | Yes | Yes | Yes |
+| bypass/left_click_block | Yes | Yes | Yes | Yes |
+| bypass/right_click_entity | | | | |
+| bypass/before_entity_hurt | | | | |
+| bypass/farmland_trampled | | | | |
+| bypass/block_placed | | | | |
+| bypass/bucket_filled | | | | |
+| bypass/pick_up_xp | | | | |
+| bypass/pick_up_item | | | | |
+| bypass/entity_griefing | | | | |
+| bypass/bonemeal_used | | | | |
+| bypass/struck_by_lightning | | | | |

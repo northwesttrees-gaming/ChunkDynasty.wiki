@@ -23,6 +23,6 @@ A list of tags that can bypass claims for mods can be found below.
 | bypass/bucket_filled | Yes | No | Yes | Yes |
 | bypass/pick_up_xp | Yes | No | Yes | Yes |
 | bypass/pick_up_item | Yes | No | Yes | Yes |
-| bypass/entity_griefing | | | | |
+| bypass/entity_griefing | Yes | No | Yes | Yes |
 | bypass/bonemeal_used | | | | |
 | bypass/struck_by_lightning | | | | |

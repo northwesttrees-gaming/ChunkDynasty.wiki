@@ -7,7 +7,7 @@ A list of tags that can bypass claims for mods can be found below.
 - Items for entities are for slot 0 in their inventory.
 - Biomes can disable NorthGuard in specific biomes.
 - Entities don't support players but do support most entities.
-- The tags with "_event" allows bypassing for event/target entities.
+- The tags with "_alt" allows you to bypass the alternate entity.
 - Blocks can allow functions such as right-click events through NorthGuard.
 
 | Tag | Biome | Block | Entity | Item |
@@ -15,9 +15,9 @@ A list of tags that can bypass claims for mods can be found below.
 | bypass/right_click_block | Yes | Yes | Yes | Yes |
 | bypass/left_click_block | Yes | Yes | Yes | Yes |
 | bypass/right_click_entity | Yes | No | Yes | Yes |
-| bypass/right_click_entity_event | ^ | ^ | ^ | ^ |
+| bypass/right_click_entity_alt | ^ | ^ | ^ | ^ |
 | bypass/before_entity_hurt | Yes | No | Yes | Yes |
-| bypass/before_entity_hurt_event | ^ | ^ | ^ | ^ |
+| bypass/before_entity_hurt_alt | ^ | ^ | ^ | ^ |
 | bypass/farmland_trampled | Yes | Yes | Yes | Yes |
 | bypass/block_placed | Yes | Yes | Yes | Yes |
 | bypass/bucket_filled | Yes | No | Yes | Yes |

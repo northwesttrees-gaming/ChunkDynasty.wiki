@@ -8,7 +8,7 @@ A list of tags that can bypass claims for mods can be found below.
 - Biomes can disable NorthGuard in specific biomes.
 - Entities don't support players but do support most entities.
 - The tags with "_event" allows bypassing for event/target entities.
-- Blocks can allow functions such as right-click events through NorthGaurd.
+- Blocks can allow functions such as right-click events through NorthGuard.
 
 | Tag | Biome | Block | Entity | Item |
 | --- | --- | --- | --- | --- |

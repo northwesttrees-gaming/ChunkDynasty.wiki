@@ -21,4 +21,16 @@ Custom worlds are also supported with this modification.
     - ``String``: The owner's name of the claim.
     - ``String``: The renter's name of the claim.
     - ``String``: A String array of member names.
-    
+    - ``String``: A String array of flags. (Planned)
+### Server Owned (Logic)
+Server-owned can offer protection of server-owned land such as spawn without the need of adding money to the claim each week.
+
+### Active (Logic)
+This logic variable is ``true`` if the payment of that claim was carried through.  
+This is normally automatically done if there is money in the claims balance but it can also be done through command to reactivate the claim.
+
+### For Rent (Logic)
+Players can rent out the claim, giving a member access to the claim through weekly payments, this is then added to the claims balance. If the value is ``true`` then players can rent this claim and make changes to it.
+
+### For Sale (Logic)
+Players can mark the claim for sale and set a price to sell the chunk to a new owner, if this value is ``true`` then another player can claim ownership.

@@ -80,4 +80,4 @@ This is still early in planning but this gives owners access to control the prot
 These are coded flags that are logic based to indicate specific claim protections.
 
 An example of what it could look like is below.
-``A1,B0,C0,D1,``
+``AA1,AB0,AC0,AD1,``

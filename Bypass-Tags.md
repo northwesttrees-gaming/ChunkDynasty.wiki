@@ -1,6 +1,9 @@
 # Overview
 A list of tags that can bypass claims for mods can be found below.
 
+### Flags
+Tags have priority over flags so if there is a flag that does not allow say block right-click actions and you add plains to the biome then the tag will override the plains biome allowing blocks to be right-clicked.
+
 ### Namespace
 The namespace is under ``northguard`` for all of these tags.
 

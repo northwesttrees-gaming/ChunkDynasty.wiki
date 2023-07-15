@@ -85,4 +85,4 @@ This is still early in planning but this gives owners access to control the prot
 These are coded flags that are logic based to indicate specific claim protections.
 
 For more information on flags read this page.  
-Wiki: Claim Flags
+[Wiki: Claim Flags](https://github.com/northwesttrees-gaming/NorthGuard/wiki/Claim-Flags)

@@ -11,6 +11,7 @@ Flags use a string array to store what state the flag is in. To a general observ
 - A value of 0 means it's disabled, while a value of 1 means it's enabled.
 
 # List Of Flags
+### Added in 1.0.0
 - ``AA0/AA1`` - Controls "**BLOCK RIGHT-CLICK**" protection.
 - ``AB0/AB1`` - Controls "**BLOCK LEFT-CLICK**" protection.
 - ``AC0/AC1`` - Controls "**ENTITY RIGHT-CLICK**" protection.
@@ -23,4 +24,6 @@ Flags use a string array to store what state the flag is in. To a general observ
 - ``AJ0/AJ1`` - Controls "**ENTITY GRIEFING**" protection.
 - ``AK0/AK1`` - Controls "**BONEMEAL USED**" protection.
 - ``AL0/AL1`` - Controls "**STRUCK BY LIGHTING**" protection.
-- ``AM0/AM1`` - Controls "**CHAT ALERTS**" messages.
+- ``AM0/AM1`` - Controls "**ENTITY CHAT ALERTS**" messages.
+- ``AN0/AN1`` - Controls "**PLAYER CHAT ALERTS**" messages.
+- ``AO0/AO1`` - Controls "**PROJECTILE CHAT ALERTS**" messages.

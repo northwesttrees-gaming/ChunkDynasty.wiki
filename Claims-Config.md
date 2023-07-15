@@ -21,8 +21,9 @@ Custom worlds are also supported with this modification.
     - ``Number``: The claim balance.
     - ``String``: The owner's name of the claim.
     - ``String``: The renter's name of the claim.
+    - ``String``: Tge claim's display name.
     - ``String``: A String array of member names.
-    - ``String``: A String array of flags. (Planned)
+    - ``String``: A String array of flags.
 
 ### Server Owned (Logic)
 Server-owned can offer protection of server-owned land such as spawn without the need of adding money to the claim each week.
@@ -67,6 +68,10 @@ This name is given to the renter of the claim.
 This name can be set to "none" to disable renting names, this is done automatically if the renter leaves the claim.
 This is used when checking permissions. Renters always can do things in the claim.
 
+### Display Name (String)
+When the "AM" flag is enabled owners, renters and members will get a message in chat letting them know about an event by someone not part of the claim.  
+In the message, it will list the display name of what claim the action happened on.
+
 ### Member Names (String)
 Example ``name1,name2,name3,``
 This name is a string array, each name is separated by a comma.
@@ -79,5 +84,5 @@ This is used when checking permissions. Members always can do things in the clai
 This is still early in planning but this gives owners access to control the protection of the claim using commands.
 These are coded flags that are logic based to indicate specific claim protections.
 
-An example of what it could look like is below.
-``AA1,AB0,AC0,AD1,``
+For more information on flags read this page.  
+Wiki: Claim Flags

@@ -21,7 +21,7 @@ Custom worlds are also supported with this modification.
     - ``Number``: The claim balance.
     - ``String``: The owner's name of the claim.
     - ``String``: The renter's name of the claim.
-    - ``String``: Tge claim's display name.
+    - ``String``: The claim's display name.
     - ``String``: A String array of member names.
     - ``String``: A String array of flags.
 

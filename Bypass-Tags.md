@@ -12,17 +12,17 @@ A list of tags that can bypass claims for mods can be found below.
 
 | Tag | Biome | Block | Entity | Item |
 | --- | --- | --- | --- | --- |
-| bypass/right_click_block | Yes | Yes | Yes | Yes |
-| bypass/left_click_block | Yes | Yes | Yes | Yes |
-| bypass/right_click_entity | Yes | No | Yes | Yes |
+| bypass/right_click_block | | | | |
+| bypass/left_click_block | | | | |
+| bypass/right_click_entity | | | | |
 | bypass/right_click_entity_alt | ^ | ^ | ^ | ^ |
-| bypass/before_entity_hurt | Yes | No | Yes | Yes |
+| bypass/before_entity_hurt | Yes | No | Yes | No |
 | bypass/before_entity_hurt_alt | ^ | ^ | ^ | ^ |
-| bypass/farmland_trampled | Yes | Yes | Yes | Yes |
-| bypass/block_placed | Yes | Yes | Yes | Yes |
-| bypass/bucket_filled | Yes | No | Yes | Yes |
-| bypass/pick_up_xp | Yes | No | Yes | Yes |
-| bypass/pick_up_item | Yes | No | Yes | Yes |
-| bypass/entity_griefing | Yes | No | Yes | Yes |
-| bypass/bonemeal_used | Yes | Yes | Yes | Yes |
-| bypass/struck_by_lightning | Yes | No | Yes | Yes |
+| bypass/farmland_trampled | | | | |
+| bypass/block_placed | | | | |
+| bypass/bucket_filled | | | | |
+| bypass/pick_up_xp | | | | |
+| bypass/pick_up_item | | | | |
+| bypass/entity_griefing | | | | |
+| bypass/bonemeal_used | | | | |
+| bypass/struck_by_lightning | | | | |

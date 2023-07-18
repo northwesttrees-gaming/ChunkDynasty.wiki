@@ -1,88 +1,95 @@
 # Overview
-Each world has its own ``claims.json``.  
-Custom worlds are also supported with this modification.
+Each world has its own claims folder which has files with all the created claims in the world.  
+By default, there will be one claim made located at chunks x0 and z0 which will act as your spawn chunk.  
+File names are named after the x and z axis point of the chunk. Example ``0_0.json``  
 
 # Server Configuration
-- ``activated``: If true then the world will use NorthGuard for protection. The default is true.  
-- ``use_my_economy``: If true player claims will use [MyEconomy](https://github.com/northwesttrees-gaming/MyEconomy) money in the claim block to keep the claim active.
-- ``allow_auto_pay``: A setting for the world that can allow auto payment from the player's bank account using MyEconomy. (Planned)
-- ``cost``: The price of the claim each week.
-- ``property``: The main object for claims in the world.  
-  - ``#``: Claim ID and the value is for its settings.  
-    - ``Logic``: If the claim is a server-owned claim.  
-    - ``Logic``: If the claim is active.  
-    - ``Logic``: If the claim is for rent.
-    - ``Logic``: If the claim is for sale.
-    - ``Number``: The minimum X position of the chunk.
-    - ``Number``: The minimum Y position of the chunk.
-    - ``Number``: The minimum Z position of the chunk.
-    - ``Number``: The claim rent price.
-    - ``Number``: The claim sell price.
-    - ``Number``: The claim balance.
-    - ``String``: The owner's name of the claim.
-    - ``String``: The renter's name of the claim.
-    - ``String``: The claim's display name.
-    - ``String``: A String array of member names.
-    - ``String``: A String array of flags.
+- ``chunk_x``: The minimum X position of the chunk.  
+- ``chunk_z``: The minimum Z position of the chunk.  
+- ``server_owned``: If the claim is server-owned.  
+- ``active``: If the claim is active.  
+- ``for_rent``: If the claim is for rent.  
+- ``for_sale``: If the claim is for sale.  
+- ``auto_payments``: If the claim can make auto payments from the owner's bank account.
+- ``rent_price``: The amount of money to charge for renting the claim.
+- ``sell_price``: The amount of money to charge for selling the claim.
+- ``balance``: The amount of money in the claim.
+- ``owner_name``: The current name of the owner of the claim.
+- ``renter_name``: The current name of the player renting the claim.
+- ``member_names``: A list of member names of the claim using commas to make new entries.
+- ``clame_name``: The name of the claim.
+- ``flags``: A list of flags for the claim using commas to make new entries.
 
-## Server Owned (Logic)
-Server-owned can offer protection of server-owned land such as spawn without the need of adding money to the claim each week.
+*** 
 
-## Active (Logic)
-This logic variable is ``true`` if the payment of that claim was carried through.  
-This is normally automatically done if there is money in the claims balance but it can also be done through command to reactivate the claim.
+### Chunk X
+- The minimum X position of the chunk.
+- Should not be edited.
+- Entity Number NBT Variable.
 
-## For Rent (Logic)
-Players can rent out the claim, giving a member access to the claim through weekly payments, this is then added to the claims balance. If the value is ``true`` then players can rent this claim and make changes to it.
+### Chunk Z
+- The minimum Z position of the chunk.
+- Should not be edited.
+- Entity Number NBT Variable.
 
-## For Sale (Logic)
-Players can mark the claim for sale and set a price to sell the chunk to a new owner, if this value is ``true`` then another player can claim ownership.
+### Server Owned
+- Can be used to make server-owned claims that don't require payments.
+- Entity Logic NBT Variable.
 
-## Chunk Pos X (Number)
-This is the chunk's minimum position for the X coordinate.
+### Active
+- If not server owned, and the claim has been paid the claim will remain active.
+- Entity Logic NBT Variable.
 
-## Chunk Pos Y (Number)
-This is the chunk's minimum position for the Y coordinate. This is currently unused.
+### For Rent
+- If true random players can join the claim for a price to have access to the claim.
+- Only one player can rent at a time.
+- Entity Logic NBT Variable.
 
-## Chunk Pos Z (Number)
-This is the chunk's minimum position for the Z coordinate.
+### For Sale.
+- If true you can gain money by selling the claim to another player. 
+- This transfers ownership and resets permissions.
+- Entity Logic NBT Variable.
 
-## Rent Price (Number)
-This controls how much money the renter needs to pay each week.
+### Auto Payments
+- If true then the claim can send/take money from the owner's bank account directly.
+- Entity Logic NBT Variable.
 
-## Sell Price (Number)
-This controls how much money the claim is bought for by a third party.
+### Rent Price
+- The price that is deducted from the renter each week.
+- If the server is using ``use_rent_tax`` then the amount of money gained will be lower.
+- Entity Number NBT Variable.
 
-## Balance (Number)
-This is how much the claim has been stored in the account of the claim. The balance is used automatically when the claim's payment period is up if there is money in the claim. If the world config file supports players using their bank accounts from MyEconomy then it will make an attempt to use money from their after the claims balance. If this fails as well or it can't do so it will simply mark the claim as inactive which can be claimed by other players.
+### Sell Price
+- The total amount of money you want to sell the chunk for.
+- If the server is using ``use_sale_tax`` then the amount of money gained will be lower.
+- Entity Number NBT Variable.
 
-## Owner Name (String)
-This is a single player's display name.
-This stores the claim's current owner's name.  
-This name can be set to "none" to disable ownership.
-This is used when checking permissions. Owners always can do things in the claim.
+### Balance
+- If auto payments are disabled then the claim will use the claims balance.
+- People renting will have their money added to the claim's balance if auto payments are disabled.
+- If the claim is sold then the amount of money in the claim will be removed and sent to the old-owners bank account.
+- If the server is using ``use_claim_cost`` and auto payments are disabled then the claim will deduct money from the balance of the claim instead.
+- Entity Number NBT Variable.
 
-## Renter Name (String)
-This is a single player's display name.
-This name is given to the renter of the claim.
-This name can be set to "none" to disable renting names, this is done automatically if the renter leaves the claim.
-This is used when checking permissions. Renters always can do things in the claim.
+### Owners Name
+- This stores the display name of the owner.
+- Entity String NBT Variable.
 
-## Display Name (String)
-When the "AM" flag is enabled owners, renters and members will get a message in chat letting them know about an event by someone not part of the claim.  
-In the message, it will list the display name of what claim the action happened on.
+### Renter Name
+- This stores the display name of the renter.
+- Entity String NBT Variable.
 
-## Member Names (String)
-Example ``name1,name2,name3,``
-This name is a string array, each name is separated by a comma.
-This is a player's display name.
-Member names can be added or removed by the owner or renter of the claim.
-This name can be set to "none" to disable members, this is automatically done when the renter leaves or the claim is sold.
-This is used when checking permissions. Members always can do things in the claim.
+### Member Names
+- This stores the display name of all the members in the claim.
+- Entity String NBT Variable.
 
-## Flags (String)
-This is still early in planning but this gives owners access to control the protection of the claim using commands.
-These are coded flags that are logic based to indicate specific claim protections.
+### Claim Name
+- This is the display name for the claim.
+- The display name is used in the alert messages for the claim.
+- Entity String NBT Variable.
 
-For more information on flags read this page.  
-[Wiki: Claim Flags](https://github.com/northwesttrees-gaming/NorthGuard/wiki/Claim-Flags)
+### Flags
+- This stores protection setting for the claim in a string array using commas to separate flags.
+- Entity String NBT Variable.
+- See this page for more information on flags  
+  [[Wiki: Flags]](https://github.com/northwesttrees-gaming/ChunkDynasty/wiki/Claim-Flags)

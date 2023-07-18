@@ -27,4 +27,4 @@ Flags use a string array to store what state the flag is in. To a general observ
 - ``AM0/AM1`` - Controls "**ENTITY CHAT ALERTS**" messages.
 - ``AN0/AN1`` - Controls "**PLAYER CHAT ALERTS**" messages.
 - ``AO0/AO1`` - Controls "**PROJECTILE CHAT ALERTS**" messages.
-- ``AP0/AP1`` - Controls "*ENTITY ATTACKED*" protection.
+- ``AP0/AP1`` - Controls "**ENTITY ATTACKED**" protection.

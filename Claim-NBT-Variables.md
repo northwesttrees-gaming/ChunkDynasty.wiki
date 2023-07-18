@@ -1,24 +1,27 @@
 # Overview
-NBT Variables are applied to the entity performing the action normally.  
-When a global trigger takes place the claims.json file for that world will be read and stored to the entity.  
-This allows other mods to make use of the variables stored in the entities as well as NorthGuard.
+NBT Variables are applied to the entity performing the action.  
+Each claim has its own set of settings which can be found in the following path.  
+``./<game_directory>/saves/<world_name>/config/chunkdynasty/<world_path>/claims``  
+The only variable not stored in the claim settings is ``ClaimStopEvent`` which is used to cancel the event.  
+ClaimStopEvent is toggled based on the permissions form the claim's settings.
 
 # Claim NBT Variables
 ### Added in 1.0.0
 | Name | Type | Values | Example |
 | --- | --- | --- | --- |
-| NorthGuardClaimServerOwned | Boolean | true/false | true |
-| NorthGuardClaimActive | Boolean | true/false | true |
-| NorthGuardClaimForRent | Boolean | true/false | true |
-| NorthGuardClaimForSale | Boolean | true/false | true |
-| NorthGuardClaimPositionX | Number | Minimum X Chunk Coordinates | 16 |
-| NorthGuardClaimPositionY | Number | Minimum Y Chunk Coordinates | 16 |
-| NorthGuardClaimPositionZ | Number | Minimum Z Chunk Coordinates | 16 |
-| NorthGuardClaimRentPrice | Number | Price | 0.0 |
-| NorthGuardClaimSalePrice | Number | Price | 0.0 |
-| NorthGuardClaimBalance | Number | Price | 0.0 |
-| NorthGuardClaimOwner | Text | Owner's Name | NorthWestTrees |
-| NorthGuardClaimRenter | Text | Renter's Name | NorthWestTrees |
-| NorthGuardClaimName | Text | Claim Display Name | Hello World |
-| NorthGuardClaimMember | Text | List Of Member's Names | NorthWestTrees,Bob, |
-| NorthGuardClaimFlags | Text | List Of Flag Values | AA1,AB0, |
+| ChunkDynastyClaimServerOwned | Boolean | true/false | true |
+| ChunkDynastyClaimActive | Boolean | true/false | true |
+| ChunkDynastyClaimForRent | Boolean | true/false | true |
+| ChunkDynastyClaimForSale | Boolean | true/false | true |
+| ChunkDynastyClaimAutoPayments | Boolean | true/false | true |
+| ChunkDynastyClaimStopEvent | Logic | true/false | true |
+| ChunkDynastyClaimPositionX | Number | Minimum X Chunk Coordinates | 16 |
+| ChunkDynastyClaimPositionZ | Number | Minimum Y Chunk Coordinates | 16 |
+| ChunkDynastyClaimRentPrice | Number | Price | 0.0 |
+| ChunkDynastyClaimSellPrice | Number | Price | 0.0 |
+| ChunkDynastyClaimBalance | Number | Price | 0.0 |
+| ChunkDynastyClaimOwnerName | Text | Owner's Name | NorthWestTrees |
+| ChunkDynastyClaimRenterName | Text | Renter's Name | NorthWestTrees |
+| ChunkDynastyClaimMemberNames | Text | List Of Member's Names | NorthWestTrees,Bob, |
+| ChunkDynastyClaimName | Text | Claim Display Name | Hello World |
+| ChunkDynastyClaimFlags | Text | List Of Flag Values | AA1,AB0, |

@@ -22,12 +22,18 @@ Levels are optional, you can also just use debug strings for all levels.
 
 ## AD - Before Entity Is Hurt
 ### CheckForClaimBeforeEntityIsHurt
+- Calls: "GetWroldActiveState"
+- Calls: "CheckForClaimBeforeEntityIsHurtCheckClaim"  
+
 | | Value |
 | --- | --- |
 | String | check.for.claim.before.entity.is.hurt |
 | Levels | 1 to 3 |
 
 ### CheckForClaimBeforeEntityIsHurtCheckClaim 
+- Calls: "CheckClaimMembersSourceEntity" (Level 3a)
+- Calls: "CheckClaimMembersSourceEntityOwner" (Level 3b)  
+
 | | Value |
 | --- | --- |
 | String | check.for.claim.before.entity.is.hurt.check.claim |
@@ -51,12 +57,18 @@ Levels are optional, you can also just use debug strings for all levels.
 
 ## AP - Entity Attacked
 ### CheckForClaimEntityAttacked
+- Calls: "GetWroldActiveState"
+- Calls: "CheckForClaimEntityAttackedCheckClaim"  
+
 | | Value |
 | --- | --- |
 | String | check.for.claim.entity.attacked |
 | Levels | 1 to 3 |
 
 ### CheckForClaimEntityAttackedCheckClaim
+- Calls: "CheckClaimMembersSourceEntity" (Level 3a)
+- Calls: "CheckClaimMembersSourceEntityOwner" (Level 3b)  
+
 | | Value |
 | --- | --- |
 | String | check.for.claim.entity.attacked.check.claim |

@@ -1,3 +1,4 @@
+> # ⚠ This page is being worked on!
 Procedures can be debugged using the following strings while debug mode is set to ``true``.
 # Debug Mode
 When the debug mode variable is set to ``true`` you can then use debug strings to debug procedures.  
@@ -13,6 +14,12 @@ This can be done using ``(String).#`` for your debug string.
 Levels are optional, you can also just use debug strings for all levels.
 
 # Protection Procedures
+## AA - Block Right Clicked
+
+## AB - Block Left Clicked
+
+## AC - Entity Right Clicked
+
 ## AD - Before Entity Is Hurt
 ### CheckForClaimBeforeEntityIsHurt
 | | Value |
@@ -25,6 +32,22 @@ Levels are optional, you can also just use debug strings for all levels.
 | --- | --- |
 | String | check.for.claim.before.entity.is.hurt.check.claim |
 | Levels | 1 to 3 |
+
+## AE - Farmland Trampled
+
+## AF - Block Placed
+
+## AG - Bucket Filled
+
+## AH - XP Picked Up
+
+## AI - Item Picked Up
+
+## AJ - Entity Griefed
+
+## AK - Bonemeal Used
+
+## AL - Struck By Lightning
 
 ## AP - Entity Attacked
 ### CheckForClaimEntityAttacked

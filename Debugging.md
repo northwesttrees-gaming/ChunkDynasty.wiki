@@ -14,6 +14,12 @@ Levels are optional, you can also just use debug strings for all levels.
 
 # Protection Procedures
 ## AD - Before Entity Is Hurt
+### CheckForClaimBeforeEntityIsHurt
+| | Value |
+| --- | --- |
+| String | check.for.claim.before.entity.is.hurt |
+| Levels | 1 to 3 |
+
 ### CheckForClaimBeforeEntityIsHurtCheckClaim 
 | | Value |
 | --- | --- |
@@ -21,6 +27,12 @@ Levels are optional, you can also just use debug strings for all levels.
 | Levels | 1 to 3 |
 
 ## AP - Entity Attacked
+### CheckForClaimEntityAttacked
+| | Value |
+| --- | --- |
+| String | check.for.claim.entity.attacked |
+| Levels | 1 to 3 |
+
 ### CheckForClaimEntityAttackedCheckClaim
 | | Value |
 | --- | --- |

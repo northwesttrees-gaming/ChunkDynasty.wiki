@@ -13,12 +13,14 @@ This can be done using ``(String).#`` for your debug string.
 Levels are optional, you can also just use debug strings for all levels.
 
 # Protection Procedures
+## AD - Before Entity Is Hurt
 ### CheckForClaimBeforeEntityIsHurtCheckClaim 
 | | Value |
 | --- | --- |
 | String | check.for.claim.before.entity.is.hurt.check.claim |
 | Levels | 1 to 3 |
 
+## AP - Entity Attacked
 ### CheckForClaimEntityAttackedCheckClaim
 | | Value |
 | --- | --- |
